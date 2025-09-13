@@ -1,0 +1,13 @@
+sin(pi);
+sin(1);
+sin(pi);
+cos(1);
+help();
+a=5;
+b=545;
+a+6;
+workspace();
+clear(a);
+workspace();
+a+6;
+b+10;
